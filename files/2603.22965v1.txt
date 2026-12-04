@@ -1,6 +1,15 @@
-@article{he2026few,
-  title={Few-Shot Generative Model Adaption via Identity Injection and Preservation},
-  author={He, Yeqi and Li, Liang and Zhang, Jiehua and Sun, Yaoqi and Sheng, Xichun and Zhao, Zhidong and Yan, Chenggang},
-  journal={arXiv preprint arXiv:2603.22965},
-  year={2026}
+@article{10.1145/3872103,
+author = {He, Yeqi and Li, Liang and Zhang, Jiehua and Sun, Yaoqi and Sheng, Xichun and Zhao, Zhidong and Yan, Chenggang},
+title = {Few-Shot Generative Model Adaption via Identity Injection and Preservation},
+year = {2026},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+issn = {1551-6857},
+url = {https://doi.org/10.1145/3872103},
+doi = {10.1145/3872103},
+abstract = {Training generative models with limited data presents severe challenges of mode collapse. A common approach is to adapt a large pretrained generative model upon a target domain with very few samples (fewer than 10), known as few-shot generative model adaptation. However, existing methods often suffer from forgetting source domain identity knowledge during adaptation, which degrades the quality of generated images in the target domain. To address this, we propose Identity Injection and Preservation (I2P), which leverages identity injection and consistency alignment to preserve the source identity knowledge. Specifically, we first introduce an identity injection module that integrates source domain identity knowledge into the target domain’s latent space, ensuring the generated images retain key identity knowledge of the source domain. Second, we design an identity substitution module, which includes a style-content decoupler and a reconstruction modulator, to further enhance source domain identity preservation. We enforce identity consistency constraints by aligning features from identity substitution, thereby preserving identity knowledge. Both quantitative and qualitative experiments show that our method achieves substantial improvements over state-of-the-art methods on multiple pubilc datasets and 5 metrics.},
+note = {Just Accepted},
+journal = {ACM Trans. Multimedia Comput. Commun. Appl.},
+month = nov,
+keywords = {Few-shot adaptation, Identity injection, Identity preservation}
 }
