@@ -389,7 +389,7 @@ SCSS 目录中的每个文件都属于上述模块；`assets/css/main.scss` 负�
 | 文件 | 功能 |
 | --- | --- |
 | `2124893.pdf` / `2124893.txt` | 2021 ICM 论文 PDF 与文本/BibTeX 资料。 |
-| `2603.22965v1.pdf` / `2603.22965v1.txt` | I²P 论文 PDF 与文本/BibTeX 资料。 |
+| `He_Few-Shot_Generative_Model_Adaption_via_Identity_Injection_and_Preservation_TOMM_2026_paper.pdf` / `.txt` | I²P 的 ACM TOMM 期刊版论文 PDF 与 BibTeX 资料。 |
 | `He_HAM_A_Training-Free_Style_Transfer_Approach_via_Heterogeneous_Attention_Modulation_CVPRF_2026_paper.pdf` / `.txt` | HAM CVPR 2026 论文 PDF 与引用资料。 |
 | `PersonalCV-zh.pdf` | 中文个人简历。 |
 | `d2l-notes-LICENSE.txt` | D2L 笔记相关授权说明。 |
